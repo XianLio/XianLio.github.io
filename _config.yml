@@ -23,7 +23,7 @@ repository : "XianLio/XianLio.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.png?v=fe231f9"
   name: "Xian Li"
   pronouns         : # example: "she/her"  
   bio: "University lecturer | Medical imaging & AI"
@@ -202,7 +202,6 @@ exclude:
   - _pages/page-archive.html
   - _pages/portfolio.html
   - _pages/publications.html
-  - _pages/sitemap.md
   - _pages/tag-archive.html
   - _pages/talkmap.html
   - _pages/talks.html
