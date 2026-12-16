@@ -7,5 +7,7 @@ main:
     url: /#publications
   - title: "Teaching"
     url: /#teaching
+  - title: "Technical Profile"
+    url: /technical/
   - title: "CV (PDF)"
     url: /files/Xian-Li-CV.pdf
